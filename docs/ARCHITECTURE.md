@@ -5,7 +5,7 @@
 **Author & Sole Maintainer:** Sami Nazih Ayubi (Principal Engineer & Sole Director, Veranuity Ltd, UK Company No. `17620110`)  
 **Licence:** GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)  
 **Target Public Repository:** `https://github.com/synapse-vandal/livellum-core`  
-**Website:** `https://livellum.co.uk`  
+**Website:** `https://livellum.io`  
 **AI / Determinism Guarantee:** `100%` deterministic local-first software. **Zero Generative AI, zero LLM dependencies, zero cloud inference.**
 
 ---

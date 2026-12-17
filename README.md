@@ -55,6 +55,6 @@ livellum verify --bundle ./sealed_bundle
 ## Open-Core Governance & Licence
 
 * **Licence:** GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`). See [LICENSE](LICENSE).
-* **Author & Maintainer:** Sami Nazih Ayubi ([Veranuity Ltd](https://livellum.co.uk), UK Company No. `17620110`).
+* **Author & Maintainer:** Sami Nazih Ayubi ([Veranuity Ltd](https://veranuity.co.uk), UK Company No. `17620110`).
 * **Architecture Specification:** See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-* **Commercial Boundary:** The complete preservation engine in this repository is free/libre open-source software with zero feature gating. Commercial turnkey managed institutional audits, SLA support, and bespoke court-formatted legal e-bundle services are provided separately via [livellum.co.uk](https://livellum.co.uk).
+* **Commercial Boundary:** The complete preservation engine in this repository is free/libre open-source software with zero feature gating. Commercial turnkey managed institutional audits, SLA support, and bespoke court-formatted legal e-bundle services are provided separately via [livellum.io](https://livellum.io).

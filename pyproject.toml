@@ -56,7 +56,7 @@ dev = ["pytest>=8.0.0", "python-docx>=1.1.0"]
 livellum = "livellum.cli:main"
 
 [project.urls]
-Homepage = "https://livellum.co.uk"
+Homepage = "https://livellum.io"
 Repository = "https://github.com/synapse-vandal/livellum-core"
 Documentation = "https://github.com/synapse-vandal/livellum-core/blob/main/docs/ARCHITECTURE.md"
 

@@ -21,7 +21,7 @@ import httpx
 
 from livellum.models import AuditVerdict, CitationRecord
 
-USER_AGENT = "LiVellum-OpenCore/0.1.0 (+https://livellum.co.uk)"
+USER_AGENT = "LiVellum-OpenCore/0.1.0 (+https://livellum.io)"
 
 SOFT_404_TITLE_PATTERNS = [
     r"\b404\b",
